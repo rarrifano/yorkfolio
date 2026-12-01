@@ -1,5 +1,5 @@
 # YorkFolio — stdlib-only Python app: no pip install needed.
-FROM docker.io/library/python:3.14-slim
+FROM docker.io/library/python:3.15-slim
 
 ARG VERSION=dev
 LABEL org.opencontainers.image.title="YorkFolio" \
